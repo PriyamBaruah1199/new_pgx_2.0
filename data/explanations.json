@@ -1,0 +1,8 @@
+{
+  "CYP2D6": "CYP2D6 converts tamoxifen to endoxifen, the active metabolite responsible for therapeutic effect.",
+  "CYP2C19": "CYP2C19 activates clopidogrel into its active thiol metabolite.",
+  "TPMT": "TPMT detoxifies thiopurines such as mercaptopurine; reduced activity increases toxicity.",
+  "NUDT15": "NUDT15 regulates thiopurine metabolism; variants greatly increase toxicity risk.",
+  "HLA-B*15:02": "HLA-B*15:02 is strongly associated with carbamazepine-induced Stevens-Johnson syndrome.",
+  "CYP3A5": "CYP3A5 contributes to carbamazepine metabolism and influences serum levels."
+}

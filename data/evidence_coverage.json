@@ -1,0 +1,6 @@
+{
+  "Tamoxifen": { "EAS": "Moderate", "EUR": "High", "AFR": "Low" },
+  "Carbamazepine": { "EAS": "High", "EUR": "Low", "AFR": "Low" },
+  "Clopidogrel": { "EAS": "High", "EUR": "High", "AFR": "Moderate" },
+  "Mercaptopurine": { "EAS": "Moderate", "EUR": "High", "AFR": "Moderate" }
+}

@@ -1,0 +1,97 @@
+{
+  "Tamoxifen": {
+    "CYP2D6": {
+      "High": {
+        "recommendation": "Standard dose (20 mg/day) is appropriate.",
+        "reason": "Normal CYP2D6 activity supports adequate endoxifen formation."
+      },
+      "Moderate": {
+        "recommendation": "Consider increasing dose to 40 mg/day OR switching to an aromatase inhibitor.",
+        "reason": "Intermediate CYP2D6 activity leads to reduced endoxifen levels."
+      },
+      "Low": {
+        "recommendation": "Avoid tamoxifen; use aromatase inhibitor if appropriate.",
+        "reason": "Poor metabolizers have severely reduced CYP2D6 activity, lowering efficacy."
+      }
+    }
+  },
+
+  "Carbamazepine": {
+    "HLA-B*15:02": {
+      "High": {
+        "recommendation": "Avoid carbamazepine",
+        "reason": "High-risk allele strongly associated with Stevens-Johnson syndrome and toxic epidermal necrolysis."
+      },
+      "Moderate": {
+        "recommendation": "Use only if benefits outweigh risks; close monitoring required.",
+        "reason": "Intermediate risk for severe cutaneous reactions."
+      },
+      "Low": {
+        "recommendation": "Standard dosing appropriate.",
+        "reason": "No increased risk of severe cutaneous adverse reactions."
+      }
+    },
+    "CYP3A5": {
+      "High": {
+        "recommendation": "Standard maintenance dose.",
+        "reason": "Extensive metabolizers clear carbamazepine predictably."
+      },
+      "Moderate": {
+        "recommendation": "Start with 20–30% lower dose and titrate.",
+        "reason": "Reduced enzyme activity can increase exposure."
+      },
+      "Low": {
+        "recommendation": "Use lower starting dose (50% of standard) and titrate slowly.",
+        "reason": "Poor metabolizers risk carbamazepine toxicity."
+      }
+    }
+  },
+
+  "Clopidogrel": {
+    "CYP2C19": {
+      "High": {
+        "recommendation": "Standard dose (75 mg/day) appropriate.",
+        "reason": "Normal metabolizer forms active metabolite efficiently."
+      },
+      "Moderate": {
+        "recommendation": "Consider prasugrel or ticagrelor instead of clopidogrel.",
+        "reason": "Intermediate metabolizers have reduced active metabolite formation."
+      },
+      "Low": {
+        "recommendation": "Avoid clopidogrel; switch to prasugrel or ticagrelor.",
+        "reason": "Poor metabolizers do not adequately activate clopidogrel, increasing thrombosis risk."
+      }
+    }
+  },
+
+  "Mercaptopurine": {
+    "TPMT": {
+      "High": {
+        "recommendation": "Standard dose appropriate.",
+        "reason": "Normal TPMT function supports expected drug clearance."
+      },
+      "Moderate": {
+        "recommendation": "Reduce dose to 30–80% of normal; titrate based on ANC.",
+        "reason": "Intermediate metabolizers accumulate active metabolites causing myelosuppression."
+      },
+      "Low": {
+        "recommendation": "Start at ~10% of normal dose or consider alternative therapy.",
+        "reason": "Poor metabolizers risk life-threatening myelosuppression."
+      }
+    },
+    "NUDT15": {
+      "High": {
+        "recommendation": "Standard dose appropriate.",
+        "reason": "Normal NUDT15 function ensures stable metabolite levels."
+      },
+      "Moderate": {
+        "recommendation": "Reduce starting dose by 50–80%.",
+        "reason": "Intermediate metabolizers accumulate thiopurine metabolites."
+      },
+      "Low": {
+        "recommendation": "Drastically reduce dose (10% of normal) OR avoid mercaptopurine.",
+        "reason": "Loss of NUDT15 function causes extreme sensitivity to thiopurines."
+      }
+    }
+  }
+}

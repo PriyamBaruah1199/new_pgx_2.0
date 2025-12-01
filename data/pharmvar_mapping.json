@@ -1,0 +1,36 @@
+{
+  "CYP2D6": {
+    "*1": "High",
+    "*2": "High",
+    "*4": "Low",
+    "*5": "Low",
+    "*10": "Moderate",
+    "*41": "Moderate"
+  },
+  "CYP2C19": {
+    "*1": "High",
+    "*2": "Low",
+    "*3": "Low",
+    "*17": "High"
+  },
+  "TPMT": {
+    "*1": "High",
+    "*2": "Moderate",
+    "*3A": "Low",
+    "*3C": "Low"
+  },
+  "NUDT15": {
+    "*1": "High",
+    "*2": "Moderate",
+    "*3": "Low"
+  },
+  "HLA-B*15:02": {
+    "positive": "High",
+    "negative": "Low"
+  },
+  "CYP3A5": {
+    "*1": "High",
+    "*3": "Low",
+    "*6": "Low"
+  }
+}
